@@ -10,14 +10,14 @@ testpaths = ["tests"]
 
 [dependency-groups]
 dev = [
-    "pytest>=9.1.1",
-    "pytest-asyncio>=1.4.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.16.10",
+    "ruff>=0.17.6",
     "voluptuous>=0.16.0",
-    "bleak>=3.0.2",
+    "bleak>=3.1.0",
     "bleak-retry-connector>=4.7.1",
-    "cryptography>=50.0.2",
+    "cryptography>=51.0.1",
     # Capped below 3.14 because aioresponses (test-only) has not shipped support for it:
     # 3.14 made ClientResponse's `stream_writer` a required kwarg, which aioresponses 0.7.9
     # does not pass, so every mocked-HTTP test dies with a TypeError. A one-file fix is open
